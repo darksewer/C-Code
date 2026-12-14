@@ -1,0 +1,26 @@
+# VS 的本地数据库，会被占用，也毫无推送价值
+.vs/
+*.vsidx
+*.suo
+*.user
+*.userosscache
+ipch/
+
+# 编译产物
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.tlog
+*.iobj
+*.ipdb
+
+# 杂项
+*.log
+*.stackdump
