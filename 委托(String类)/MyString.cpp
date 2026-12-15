@@ -40,9 +40,9 @@ String& String::operator=(const String& s) {
 
 void String::clone_if_shared() {
     if (rep->count > 1) {                 // 还有别人在用？
-        //StringRep* copy = new StringRep(*rep);   // 复制一份给自己，count 从 1 起
-        //--rep->count;                     // 我脱离共享
-        //rep = copy;
+        StringRep* copy = new StringRep(*rep);   // 复制一份给自己，count 从 1 起
+        --rep->count;                     // 我脱离共享
+        rep = copy;
     }
 }
 
