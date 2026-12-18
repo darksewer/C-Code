@@ -23,11 +23,22 @@ namespace ly {
 
 }
 
+struct Foo {
+	void method(void);
+};
+
+void Foo::method() {}
+
+
 int main()
 {
 
+	ly::shared_ptr<Foo> sp(new Foo);
 
+	Foo f(*sp);
 
+	//你写下的这个`->`会被编译器执行两次，一次用于触发 `operator->`，一次用于结果指针的成员访问。
+	sp->method();
 
 	std::cin.get();
 }

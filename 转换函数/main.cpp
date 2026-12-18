@@ -50,7 +50,7 @@ int main()
 {
 	Fraction f(3, 5);
 
-	Fraction d = f + 4;
+	double d = f + 4;
 
 	std::cin.get();
 }
