@@ -39,6 +39,7 @@ int main()
 
 	//你写下的这个`->`会被编译器执行两次，一次用于触发 `operator->`，一次用于结果指针的成员访问。
 	sp->method();
+	std::cout << "hello" << std::endl;
 
 	std::cin.get();
 }
